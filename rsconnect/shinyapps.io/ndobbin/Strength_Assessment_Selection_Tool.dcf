@@ -1,0 +1,13 @@
+name: Strength_Assessment_Selection_Tool
+title: Strength_Assessment_Selection_Tool
+username: ndobbin
+account: ndobbin
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16401718
+bundleId: 12487207
+url: https://ndobbin.shinyapps.io/Strength_Assessment_Selection_Tool/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: .RData
